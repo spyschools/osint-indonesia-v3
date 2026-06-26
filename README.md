@@ -1,4 +1,4 @@
-# OSINT V3
+OSINT Indonesia V3
 
 Cek Informasi dari NIK,NO HP Script ini tidak akan ambil data dari database ilegal, tapi hanya dari sumber OSINT publik.
 
