@@ -1,8 +1,12 @@
-# OSINT v3 Package
+# OSINT V3
 
-$ git clone https://github.com/spyschools/osint-indonesiav3.git
+Cek Informasi dari NIK,NO HP Script ini tidak akan ambil data dari database ilegal, tapi hanya dari sumber OSINT publik.
 
-$ cd osint-indonesiav3
+$ git clone https://github.com/spyschools/osint-indonesia-v3.git
+
+$ cd osint-indonesia-v3
+
+$ chmod +x osint_v3.py
 
 $ pip3 install requests beautifulsoup4
 
